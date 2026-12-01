@@ -26,7 +26,7 @@
 
 ## Web port
 
-Mojo! is also playable in browser on any device with the same game files!
+Mojo! now playable in browser on any device with the same game files!
 
 [![Check out the web port!](https://img.shields.io/badge/Check_out_the_web_port!-7354b3?style=for-the-badge)](https://jaboyalex.github.io/mojo-ps2-web/)
 
