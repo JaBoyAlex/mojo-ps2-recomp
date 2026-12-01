@@ -2,7 +2,7 @@
 
 <p align="center">
   <strong>The PS2 puzzle game, running natively on PC.</strong><br>
-  Bring your own verified USA disc. Play standalone or through RecompLauncher.
+  Bring your own verified USA disc. Play standalone or through RecompLauncher, the preferred way to play.
 </p>
 
 <p align="center">
